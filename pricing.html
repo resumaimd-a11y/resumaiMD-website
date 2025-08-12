@@ -1,0 +1,132 @@
+```html
+<!-- pricing.html -->
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-gray-50">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - Resumai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen bg-white">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-200">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="text-2xl font-bold text-gray-800">Resum<span class="text-blue-600">ai</span></a>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="how-it-works.html" class="text-gray-600 hover:text-blue-600 transition-colors">How It Works</a>
+                    <a href="pricing.html" class="text-blue-600 font-semibold">Pricing</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-600 transition-colors">Contact</a>
+                </nav>
+                <a href="submit.html" class="hidden md:inline-block bg-blue-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-blue-700">Get Started</a>
+                <button id="mobile-menu-button" class="md:hidden text-gray-700 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="how-it-works.html" class="block py-2 text-gray-600 hover:text-blue-600">How It Works</a>
+            <a href="pricing.html" class="block py-2 text-blue-600 font-semibold">Pricing</a>
+            <a href="contact.html" class="block py-2 text-gray-600 hover:text-blue-600">Contact</a>
+            <a href="submit.html" class="block mt-2 bg-blue-600 text-white font-semibold text-center px-5 py-2 rounded-lg hover:bg-blue-700">Get Started</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        <div class="bg-gray-50 py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900">Choose the Plan That's Right for You</h1>
+                    <p class="mt-4 text-lg text-gray-600">Simple, transparent pricing. Get the insights you need to get hired.</p>
+                </div>
+
+                <div class="mt-16 grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <!-- Plan 1: Starter -->
+                    <div class="border rounded-xl p-8 flex flex-col bg-white shadow-lg">
+                        <h3 class="text-2xl font-semibold text-gray-800">Starter</h3>
+                        <p class="mt-2 text-gray-500">For a quick, automated check-up.</p>
+                        <div class="mt-4">
+                            <span class="text-5xl font-bold text-gray-900">Free</span>
+                        </div>
+                        <ul class="mt-6 space-y-4 text-gray-600 flex-grow">
+                            <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>1 Resume Scan</span></li>
+                            <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Simple AI template review</span></li>
+                            <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Basic formatting & feedback</span></li>
+                        </ul>
+                        <a href="submit.html" class="mt-8 w-full text-center bg-gray-200 text-gray-800 font-semibold py-3 rounded-lg hover:bg-gray-300 transition-colors">Get Started</a>
+                    </div>
+
+                    <!-- Plan 2: Pro (Most Popular) -->
+                    <div class="border-2 border-blue-600 rounded-xl p-8 flex flex-col bg-white shadow-2xl relative">
+                        <span class="bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full absolute -top-4 left-1/2 -translate-x-1/2">MOST POPULAR</span>
+                        <h3 class="text-2xl font-semibold text-gray-800">Pro</h3>
+                        <p class="mt-2 text-gray-500">For targeting a specific job.</p>
+                        <div class="mt-4">
+                            <span class="text-5xl font-bold text-gray-900">$29</span>
+                            <span class="text-gray-500">/ one-time</span>
+                        </div>
+                        <ul class="mt-6 space-y-4 text-gray-600 flex-grow">
+                            <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>5 Resume Scans</span></li>
+                            <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Everything in Starter, plus:</span></li>
+                            <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Targeted Job Description Analysis</span></li>
+                            <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Deeper AI content feedback</span></li>
+                             <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>ATS Keyword Optimization</span></li>
+                        </ul>
+                        <a href="submit.html" class="mt-8 w-full text-center bg-blue-600 text-white font-semibold py-3 rounded-lg hover:bg-blue-700 transition-colors">Choose Pro</a>
+                    </div>
+
+                    <!-- Plan 3: Premium -->
+                    <div class="border rounded-xl p-8 flex flex-col bg-white shadow-lg">
+                        <h3 class="text-2xl font-semibold text-gray-800">Premium</h3>
+                        <p class="mt-2 text-gray-500">For expert, human insight.</p>
+                        <div class="mt-4">
+                            <span class="text-5xl font-bold text-gray-900">$79</span>
+                             <span class="text-gray-500">/ one-time</span>
+                        </div>
+                        <ul class="mt-6 space-y-4 text-gray-600 flex-grow">
+                           <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Unlimited Scans (30 days)</span></li>
+                           <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Everything in Pro, plus:</span></li>
+                           <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>**Review by an Industry Expert**</span></li>
+                           <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Personalized feedback report</span></li>
+                           <li class="flex items-start"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Priority Support</span></li>
+                        </ul>
+                        <a href="submit.html" class="mt-8 w-full text-center bg-gray-200 text-gray-800 font-semibold py-3 rounded-lg hover:bg-gray-300 transition-colors">Choose Premium</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-lg font-semibold">Resum<span class="text-blue-400">ai</span></p>
+                <div class="flex mt-4 md:mt-0 space-x-6">
+                    <a href="how-it-works.html" class="text-gray-300 hover:text-white">How It Works</a>
+                    <a href="pricing.html" class="text-white font-semibold">Pricing</a>
+                    <a href="contact.html" class="text-gray-300 hover:text-white">Contact</a>
+                </div>
+                <p class="mt-4 md:mt-0 text-sm text-gray-400">&copy; 2025 Resumai. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+</html>

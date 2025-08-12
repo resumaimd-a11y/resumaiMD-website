@@ -1,0 +1,134 @@
+<!-- 
+  This is the main page for your website. It's the first thing users will see.
+  It clearly explains what Resumai does and has a prominent button to get started.
+-->
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-gray-50">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumai - AI-Powered Resume Reviews</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1), 0 6px 6px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen bg-white">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-200">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="text-2xl font-bold text-gray-800">Resum<span class="text-blue-600">ai</span></a>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="how-it-works.html" class="text-gray-600 hover:text-blue-600 transition-colors">How It Works</a>
+                    <a href="pricing.html" class="text-gray-600 hover:text-blue-600 transition-colors">Pricing</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-600 transition-colors">Contact</a>
+                </nav>
+                <a href="submit.html" class="hidden md:inline-block bg-blue-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-blue-700 cta-button">Get Started</a>
+                <button id="mobile-menu-button" class="md:hidden text-gray-700 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="how-it-works.html" class="block py-2 text-gray-600 hover:text-blue-600">How It Works</a>
+            <a href="pricing.html" class="block py-2 text-gray-600 hover:text-blue-600">Pricing</a>
+            <a href="contact.html" class="block py-2 text-gray-600 hover:text-blue-600">Contact</a>
+            <a href="submit.html" class="block mt-2 bg-blue-600 text-white font-semibold text-center px-5 py-2 rounded-lg hover:bg-blue-700">Get Started</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <section class="bg-gray-50 py-20 sm:py-24 lg:py-32">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+                    Land Your Dream Job Faster.
+                </h1>
+                <p class="mt-4 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+                    Stop guessing what recruiters want. Get instant, AI-powered feedback on your resume to beat the applicant tracking systems and stand out from the crowd.
+                </p>
+                <div class="mt-8">
+                    <a href="submit.html" class="bg-blue-600 text-white font-bold text-lg px-8 py-4 rounded-lg hover:bg-blue-700 cta-button inline-block">Review My Resume Now</a>
+                </div>
+                <p class="mt-4 text-sm text-gray-500">Free basic review available</p>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="py-20 sm:py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Why Choose Resumai?</h2>
+                    <p class="mt-3 text-lg text-gray-600 max-w-2xl mx-auto">We combine cutting-edge AI with insights from top recruiters.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-10">
+                    <!-- Feature 1 -->
+                    <div class="text-center p-6 bg-white rounded-xl shadow-lg">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 mx-auto mb-4">
+                             <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Instant Analysis</h3>
+                        <p class="text-gray-600">Get a comprehensive report in seconds, not days. Identify critical errors and areas for improvement instantly.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="text-center p-6 bg-white rounded-xl shadow-lg">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 mx-auto mb-4">
+                            <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Keyword Optimization</h3>
+                        <p class="text-gray-600">Our AI identifies missing keywords from job descriptions to help you beat automated screening software (ATS).</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="text-center p-6 bg-white rounded-xl shadow-lg">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 mx-auto mb-4">
+                            <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Expert Human Review</h3>
+                        <p class="text-gray-600">Go beyond AI with personalized feedback from an industry expert who knows what it takes to get hired.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-lg font-semibold">Resum<span class="text-blue-400">ai</span></p>
+                <div class="flex mt-4 md:mt-0 space-x-6">
+                    <a href="how-it-works.html" class="text-gray-300 hover:text-white">How It Works</a>
+                    <a href="pricing.html" class="text-gray-300 hover:text-white">Pricing</a>
+                    <a href="contact.html" class="text-gray-300 hover:text-white">Contact</a>
+                </div>
+                <p class="mt-4 md:mt-0 text-sm text-gray-400">&copy; 2025 Resumai. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        {
+            // JavaScript for mobile menu toggle
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+</html>
